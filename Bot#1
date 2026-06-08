@@ -1,0 +1,13 @@
+from telegram import Update
+from telegram.ext import Application, CommandHandler, ContextTypes
+
+async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    await update.message.reply_text("🔸Get a bonus of €2950\n\n🔸Получить бонус 2950€\n\n@Melbet1xbet_apk\n@Melbet1xbet_apk\n@Melbet1xbet_apk")
+
+def main():
+    app = Application.builder().token("8612570022:AAGwosNGOnOHhP6e7_N7LWA5j2V6U3aGM6M").build()
+    app.add_handler(CommandHandler("start", start))
+    app.run_polling()
+
+if __name__ == "__main__":
+    main()
